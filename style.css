@@ -1,0 +1,81 @@
+body{
+    margin: 3px;
+    font-family: 'Lucida Sans', 
+    'Lucida Sans Regular', 'Lucida Grande', 
+    'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: hsl(191, 95%, 75%);
+}
+main{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+h1{
+    text-align: center;
+    color: hsl(240, 80%, 30%);
+    font-family: 'Lucida Sans', 
+    'Lucida Sans Regular', 'Lucida Grande', 
+    'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: hsl(191, 95%, 75%);
+}
+.big {
+  font-size: 1.3em;
+  color: hsl(240, 80%, 30%);
+}
+.info-box{
+    background-color: white; /* Light blue background */
+    padding: 10px;
+    margin: 20px 0 20px 20px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    overflow: hidden;
+    max-width: 250px;
+    box-shadow: 5px 5px 15px hsla(0, 0%, 0%, 0.50);
+}
+.logo-container {
+    float: right;
+    margin: 10px 20px;
+    max-width: 150px; /* Adjust size as needed */
+}
+
+.logo-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+main {
+    margin-top: 30px;
+    margin-bottom: 30px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.navbar ul{
+    list-style-type: none;
+    background-color: hsl(0, 0%, 25%);
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+}
+.navbar a{
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+    font-size: 1em;
+}
+.navbar a:hover{
+    background-color: hsl(0, 0%, 15%);
+}
+.navbar li{
+    float: left;
+}
+
+footer{
+    margin: 3px;
+    font-family: 'Lucida Sans', 
+    'Lucida Sans Regular', 'Lucida Grande', 
+    'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: hsl(191, 95%, 75%);
+}
